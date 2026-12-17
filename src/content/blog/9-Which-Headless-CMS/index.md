@@ -27,7 +27,9 @@ In this new JAM Stack world, your CMS backend and your frontend site are split. 
 
 ### Open source options
 
-#### [Netlify CMS](https://www.netlifycms.org/)
+#### [Netlify CMS](https://decapcms.org/)
+
+_Update: Netlify CMS is now called Decap CMS._
 
 Netlify is one of the most common hosting providers for the JAM stack. They've built an open source SPA which you can install as an npm module on your site, to provide a CMS experience over GitHub and Markdown, complete with editorial workflow using pull requests.
 

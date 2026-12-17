@@ -56,6 +56,5 @@ Next.js has a feature called [Automatic Static Optimization](https://nextjs.org/
 
 Once you've set up your social card meta tags, you can test your meta tags using the following tools.
 
-* [Twitter Card Validator](https://cards-dev.twitter.com/validator)
 * [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/)
 * [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/)

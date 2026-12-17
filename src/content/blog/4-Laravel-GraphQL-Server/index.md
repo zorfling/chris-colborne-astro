@@ -362,7 +362,7 @@ public function resolve($root, $args)
 
 GraphiQL is a handy web based GraphQL client, baked in when we installed Laravel GraphQL. It's similar to something like Postman which you might have used for testing REST APIs.
 
-You can access it by going to http://localhost/graphiql.
+You can access it by going to `http://localhost/graphiql`.
 
 Once you're there, you can test out the queries we defined earlier.
 
