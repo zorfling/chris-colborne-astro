@@ -51,29 +51,6 @@ export const BOOKING_URL = 'https://calendly.com/chriscolborne';
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap"
     />
-    <!--
-      Queues datafast() calls made before the deferred tracker finishes loading;
-      the tracker drains window.datafast.q on init.
-    -->
-    <script is:inline id="datafast-queue">
-      window.datafast =
-        window.datafast ||
-        function () {
-          window.datafast.q = window.datafast.q || [];
-          window.datafast.q.push(arguments);
-        };
-    </script>
-    <!--
-      is:inline keeps Astro from bundling this as a module — processed scripts
-      lose `defer` and the data-* attributes the tracker reads its config from.
-    -->
-    <script
-      is:inline
-      defer
-      data-website-id="dfid_jTHVbOl3p4o4Ik23a7UaA"
-      data-domain="chriscolborne.com"
-      src="https://datafa.st/js/script.js"
-    ></script>
   </head>
   <body>
     <header class="site-header">
@@ -91,12 +68,7 @@ export const BOOKING_URL = 'https://calendly.com/chriscolborne';
           <a class="nav-plain" href="/blog/">
             Blog
           </a>
-          <a
-            class="btn"
-            href={BOOKING_URL}
-            data-fast-goal="book_call"
-            data-fast-goal-location="header"
-          >
+          <a class="btn" href={BOOKING_URL}>
             Book a call
           </a>
         </nav>
