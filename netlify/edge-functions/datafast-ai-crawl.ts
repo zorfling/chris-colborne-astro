@@ -24,6 +24,6 @@ export default async (request: Request, context: Context) => {
 export const config: Config = {
   path: '/*',
   excludedPath: ['/_astro/*', '/favicon.png', '/og-card.png', '/profile-pic.jpg'],
-  method: ['GET', 'HEAD'],
-  onError: 'continue',
+  method: 'GET',
+  onError: 'bypass',
 };
