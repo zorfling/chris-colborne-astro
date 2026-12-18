@@ -40,7 +40,7 @@ Inspired by the excellent (but very thorough) [Mercurial to Git Rosetta stone](h
       <td width="50%">
         <code>
           git remote add origin
-          git@github.com:&lt;username&gt;/&lt;repo-name&gt;.git
+          git&#64;github.com:&lt;username&gt;/&lt;repo-name&gt;.git
         </code>
       </td>
     </tr>
